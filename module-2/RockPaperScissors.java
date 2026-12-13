@@ -2,7 +2,7 @@
 * Name: Lisa Raible
 * Date: December 13, 2026
 * Course: CSD-402 Java for Programmers
-* Assignment: Module 2.3
+* Assignment: Module 2.2
 * Description: This program allows the user to play Rock-Paper-Scissors against the computer and displays the results.
 */
 
